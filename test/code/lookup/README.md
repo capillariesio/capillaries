@@ -17,7 +17,7 @@ and requires test data to be generated - see [1_create_data.sh](./1_create_data.
 
 The diagram generated with
 ```
-go run capitoolbelt.go validate_script -script_file=../../../test/data/cfg/lookup/script_quick.yaml -params_file=../../../test/data/cfg/lookup/script_params_quick_fs_multi.yaml -detail=idx
+go run capitoolbelt.go validate_script -script_file=../../../test/data/cfg/lookup/script_quick_csv.yaml -params_file=../../../test/data/cfg/lookup/script_params_quick_fs_multi.yaml -detail=idx
 ```
 
 ![drawing](../../../doc/viz-lookup.svg)

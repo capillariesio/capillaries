@@ -161,10 +161,10 @@ One of the main purposes of the toolbelt is to give system integrators easy acce
 
 ```
 # Can be executed anytime
-go run capitoolbelt.go validate_script -script_file=../../../test/data/cfg/lookup/script_quick.yaml -params_file=../../../test/data/cfg/lookup/script_params_quick_fs_one.yaml -detail=idx
+go run capitoolbelt.go validate_script -script_file=../../../test/data/cfg/lookup/script_quick_csv.yaml -params_file=../../../test/data/cfg/lookup/script_params_quick_fs_one.yaml -detail=idx
 
 # Can be executed when the lookup script is running using two runs
-go run capitoolbelt.go get_run_status_diagram -script_file=../../../test/data/cfg/lookup/script_quick.yaml -params_file=../../../test/data/cfg/lookup/script_params_quick_fs_multi.yaml -keyspace=lookup_quicktest_fs_multi -run_id=1
+go run capitoolbelt.go get_run_status_diagram -script_file=../../../test/data/cfg/lookup/script_quick_csv.yaml -params_file=../../../test/data/cfg/lookup/script_params_quick_fs_multi.yaml -keyspace=lookup_quicktest_fs_multi -run_id=1
 ```
 
 ## Deploy tool

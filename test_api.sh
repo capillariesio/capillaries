@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo Pseudo-unit tests using gocqlmem and calling ProcessDataBatchMsg. See test_api.go comments for details. Take a while to run.
+echo Pseudo-unit tests using gocqlmem and calling ProcessDataBatchMsg. See test_api.go comments for details. Take a while to run. Make sure you run ./copy_demo_data.sh in advance.
 
 test(){
 	local test_name=$1
