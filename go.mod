@@ -9,7 +9,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/config v1.33.6
 	github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager v0.4.11
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.113.4
-	github.com/capillariesio/capigraph v1.0.1
+	github.com/capillariesio/capigraph v1.0.2
 	github.com/capillariesio/gocqlmem v1.0.4
 	github.com/fraugster/parquet-go v0.12.0
 	github.com/google/go-cmp v0.7.0
