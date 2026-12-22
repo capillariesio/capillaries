@@ -175,7 +175,7 @@ type scenario struct {
 }
 
 var lookupScenario = scenario{
-	scriptPath: "/tmp/capi_cfg/lookup_quicktest/script_quick.yaml",
+	scriptPath: "/tmp/capi_cfg/lookup_quicktest/script_quick_csv.yaml",
 	paramsPath: "/tmp/capi_cfg/lookup_quicktest/script_params_quick_fs_one.yaml",
 	startNodes: []string{"read_orders", "read_order_items"},
 	outDir:     "/tmp/capi_out/lookup_quicktest",
